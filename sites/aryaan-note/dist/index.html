@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aryaan Note is a compact voice recorder you can carry on your keychain. Speak an idea and sync it to get a transcript and a polished Notion note.">
+    <meta name="color-scheme" content="light dark">
+    <title>Aryaan Note</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./motion.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="frame header-content">
+        <a class="brand" href="#top">
+          <span class="record-mark" aria-hidden="true"></span>
+          Aryaan Note
+        </a>
+        <nav aria-label="Page sections">
+          <a href="#dashboards">Dashboards</a>
+          <a href="#tech-stack">Tech stack</a>
+          <a href="#example">Sync demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="frame">
+          <div class="hero-copy">
+            <p class="hero-category">Hardware project</p>
+            <h1 id="hero-title">Aryaan Note</h1>
+            <p class="hero-question">Ever pulled out your phone to type an idea before you forgot it?</p>
+            <p class="hero-description">Speak into a compact recorder you can carry on your keychain. Aryaan Note transcribes your voice and syncs a polished note to Notion.</p>
+            <div class="hero-actions">
+              <a class="pill pill-primary" href="#how-it-works">How it works</a>
+              <a class="pill pill-secondary" href="#example">Watch it sync</a>
+            </div>
+          </div>
+          <div class="product-showcase" id="dashboards">
+            <figure class="product">
+              <div class="product-stage" data-screen="ready">
+                <div class="product-art">
+                  <img class="prototype-photo" src="./assets/aryaan-note-studio.webp" width="649" height="900" alt="The white Aryaan Note voice recorder prototype" fetchpriority="high">
+                  <div class="prototype-display" id="prototype-display" aria-hidden="true">
+                    <div class="recording-screen">
+                      <span>REC</span>
+                      <span class="recording-circle"></span>
+                      <span>PWR to stop</span>
+                    </div>
+                    <div class="status-screen syncing-screen">
+                      <span class="status-screen-brand">Aryaan Note</span>
+                      <strong>Syncing</strong>
+                      <span class="status-screen-copy">Sending the saved recording to Supabase.</span>
+                    </div>
+                    <div class="status-screen synced-screen">
+                      <span class="status-screen-brand">Aryaan Note</span>
+                      <strong>Synced</strong>
+                      <span class="status-screen-copy">Test sync on a phone hotspot.</span>
+                      <span class="status-screen-footer">PWR: MENU</span>
+                    </div>
+                  </div>
+                  <button type="button" class="prototype-power" aria-label="Press prototype power button" aria-describedby="prototype-screen-status" aria-pressed="false" hidden>PWR</button>
+                </div>
+                <div class="press-animation" aria-hidden="true">
+                  <span class="press-pulse"></span>
+                  <img class="press-hand" src="./assets/gesture.webp" alt="">
+                </div>
+              </div>
+              <figcaption>
+                <div class="screen-navigation" role="group" aria-label="Browse device screens">
+                  <button type="button" class="screen-arrow" data-screen-step="-1" aria-label="Previous device screen" aria-controls="prototype-display" hidden><span aria-hidden="true">←</span></button>
+                  <div class="screen-caption">
+                    <span id="prototype-screen-status" role="status">Display demo · Ready</span>
+                    <span class="prototype-hint" hidden>Tap PWR or browse with arrows.</span>
+                  </div>
+                  <button type="button" class="screen-arrow" data-screen-step="1" aria-label="Next device screen" aria-controls="prototype-display" hidden><span aria-hidden="true">→</span></button>
+                </div>
+              </figcaption>
+            </figure>
+            <article class="dashboard-card dashboard-supabase" data-reveal>
+              <div class="dashboard-card-content">
+                <div class="dashboard-caption">
+                  <img class="dashboard-logo" src="./assets/supabase.svg" alt="" width="26" height="26">
+                  <div><h2>Supabase</h2><p>Voice notes sample</p></div>
+                </div>
+                <table class="dashboard-table" aria-label="Sample Supabase voice notes">
+                  <thead><tr><th scope="col">Transcript</th><th scope="col">Time</th></tr></thead>
+                  <tbody>
+                    <tr><td>Try syncing over a phone hotspot.</td><td>0:06</td></tr>
+                    <tr><td>Sketch a clip for the recorder.</td><td>0:09</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+            <article class="dashboard-card dashboard-notion" data-reveal>
+              <div class="dashboard-card-content">
+                <div class="dashboard-caption">
+                  <img class="dashboard-logo" src="./assets/notion.png" alt="" width="26" height="26">
+                  <div><h2>Notion</h2><p>Inbox sample</p></div>
+                </div>
+                <table class="dashboard-table" aria-label="Sample Notion inbox">
+                  <thead><tr><th scope="col">Note</th><th scope="col">Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Test sync on a phone hotspot</td><td>Synced</td></tr>
+                    <tr><td>Sketch a recorder clip</td><td>Synced</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="why-section frame" id="why-use-it" aria-labelledby="why-title">
+        <div class="why-panel" data-reveal>
+          <h2 id="why-title">Why use it?</h2>
+          <div class="why-copy">
+            <p>When an idea hits on a walk or between tasks, pulling out your phone, opening a notes app, and typing can break your train of thought. With Aryaan Note on your keychain, select <strong>Note</strong>, say the idea, and get back to what you were doing.</p>
+            <p>Record offline and sync later. Your Notion inbox gets a polished note with the original transcript underneath.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stack-section frame" id="tech-stack" aria-labelledby="tech-stack-title">
+        <h2 id="tech-stack-title" data-reveal>Tech stack</h2>
+        <ol class="stack-flow" aria-label="Voice note data flow" data-reveal>
+          <li class="stack-node stack-device">
+            <div class="stack-heading">
+              <span class="stack-logo record-mark" aria-hidden="true"></span>
+              <h3>Aryaan Note</h3>
+            </div>
+            <p>ESP32-S3 with an e-paper display. Records to internal flash and uploads over Wi-Fi.</p>
+          </li>
+          <li class="stack-node stack-supabase">
+            <div class="stack-heading">
+              <img class="stack-logo" src="./assets/supabase.svg" alt="" width="34" height="34">
+              <h3>Supabase</h3>
+            </div>
+            <p>Storage keeps the WAV and Postgres tracks the transcript and sync status. The Edge Function uses a server-side <strong>OpenAI API key</strong> and delivers the finished note to Notion.</p>
+          </li>
+          <li class="stack-node stack-openai">
+            <span class="stack-api-link" aria-hidden="true">↕</span>
+            <div class="stack-heading">
+              <img class="stack-logo stack-openai-logo" src="./assets/openai-blossom.png" alt="" width="34" height="34">
+              <h3>OpenAI transcription</h3>
+            </div>
+            <p>Turns the recording into text and returns the original transcript and a polished note to Supabase.</p>
+          </li>
+          <li class="stack-destinations">
+            <a class="stack-node stack-destination" href="#example" data-demo-destination="Notion">
+              <img class="stack-logo stack-notion" src="./assets/notion.png" alt="" width="34" height="34">
+              <div><h3>Notion</h3><p>Live sync for polished notes.</p></div>
+            </a>
+            <a class="stack-node stack-destination" href="#example" data-demo-destination="Obsidian">
+              <img class="stack-logo" src="./assets/obsidian.svg" alt="" width="34" height="34">
+              <div><h3>Obsidian</h3><p>Planned Markdown vault sync.</p></div>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="workflow frame" id="how-it-works" aria-labelledby="workflow-title">
+        <h2 id="workflow-title" data-reveal>Two buttons. Three steps.</h2>
+        <ol class="steps">
+          <li data-reveal>
+            <span class="step-icon record-mark" aria-hidden="true"></span>
+            <h3>Record</h3>
+            <p>Select <strong>Note</strong> on the e-paper screen and speak for up to 30 seconds. The recording stays on the device until you sync.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-icon sync-mark" aria-hidden="true">↑</span>
+            <h3>Sync</h3>
+            <p>Select <strong>Sync</strong> to send the recording over Wi-Fi. Supabase stores the audio and runs transcription and AI cleanup.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-icon note-mark" aria-hidden="true"></span>
+            <h3>Open in Notion</h3>
+            <p>The note appears in your inbox with a short title and an edited version of what you said. Your original transcript is underneath.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="example-section" id="example" aria-labelledby="example-title">
+        <div class="frame sync-demo" data-step="ready">
+          <div class="example-heading" data-reveal>
+            <h2 id="example-title">See a note land.</h2>
+            <p>Follow a sample recording from Aryaan Note through Supabase to its destination.</p>
+          </div>
+          <div class="destination-picker" role="group" aria-label="Demo destination" hidden>
+            <button type="button" class="destination" aria-pressed="true" data-destination="Notion" data-caption="Notion inbox · Example" data-description="Notion sync is available." data-arrival="Example added to the Notion inbox.">
+              <img class="destination-symbol" src="./assets/notion.png" alt="" width="32" height="32" loading="lazy">
+              <span><strong>Notion</strong><small>Available</small></span>
+            </button>
+            <button type="button" class="destination" aria-pressed="false" data-destination="Obsidian" data-caption="Obsidian vault · Planned" data-description="Preview of a planned Obsidian integration." data-arrival="Obsidian vault preview updated.">
+              <img class="destination-symbol" src="./assets/obsidian.svg" alt="" width="32" height="32" loading="lazy">
+              <span><strong>Obsidian</strong><small>Planned</small></span>
+            </button>
+            <button type="button" class="destination" aria-pressed="false" data-destination="Markdown" data-caption="Markdown · Export concept" data-description="Preview of a plain-text export for other apps." data-arrival="Markdown export preview ready.">
+              <span class="destination-symbol markdown-mark" aria-hidden="true">M↓</span>
+              <span><strong>Markdown</strong><small>Export concept</small></span>
+            </button>
+          </div>
+          <div class="example-layout">
+            <div class="sync-route">
+              <ol class="route" aria-label="Sync path">
+                <li class="route-device">
+                  <span class="route-icon record-mark" aria-hidden="true"></span>
+                  <span><strong>Aryaan Note</strong><small>Voice recording</small></span>
+                </li>
+                <li class="route-server">
+                  <img class="route-icon" src="./assets/supabase.svg" alt="" width="32" height="32" loading="lazy">
+                  <span><strong>Supabase</strong><small>Transcription and cleanup</small></span>
+                </li>
+                <li class="route-destination">
+                  <span class="route-icon" id="route-symbol"><img class="destination-symbol" src="./assets/notion.png" alt="" width="32" height="32" loading="lazy"></span>
+                  <span><strong id="route-destination">Notion</strong><small>Polished note</small></span>
+                </li>
+              </ol>
+              <div class="demo-controls" hidden>
+                <button class="pill demo-play" type="button">Play sync demo</button>
+                <p class="demo-status" role="status">Notion sync is available.</p>
+              </div>
+            </div>
+            <article class="note" data-reveal>
+              <p class="note-caption">Notion inbox · Example</p>
+              <h3>Test sync on a phone hotspot</h3>
+              <p>Before the demo, try syncing a voice note over a phone hotspot. Check that the finished note arrives.</p>
+              <details>
+                <summary>Original transcript</summary>
+                <blockquote>“Oh, before the demo, I should try syncing, like, one note on my phone hotspot. Just make sure it actually shows up.”</blockquote>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="power-section frame" aria-labelledby="power-title">
+        <div class="power-panel" data-reveal>
+          <div class="power-visual" aria-hidden="true"><span class="battery-symbol"></span></div>
+          <div>
+            <h2 id="power-title">Designed to use less power.</h2>
+            <p>The e-paper screen holds its image without a backlight. Aryaan Note records to internal flash and switches on Wi-Fi when you sync, then turns it off again.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="frame site-footer">
+      <a class="brand" href="#top">
+        <span class="record-mark" aria-hidden="true"></span>
+        Aryaan Note
+      </a>
+      <p>Built for a Supabase hackathon</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+project_id = "voice-notes"
+
+# The function authenticates the board with its own device token.
+[functions.voice-note]
+verify_jwt = false

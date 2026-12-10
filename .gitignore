@@ -1,0 +1,5 @@
+firmware/VoiceNotes/secrets.h
+.env
+.env.*
+supabase/.temp/
+firmware/build/
